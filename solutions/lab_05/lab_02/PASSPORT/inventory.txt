@@ -1,0 +1,74 @@
+=== Информация о хосте ===
+Tue Oct 27 20:41:45 UTC 2026 debian-vm
+=== Информация о пользователях ===
+root
+=== Информация о каталоге ===
+/root/lab_02
+PASSPORT
+script221
+script222
+script223
+script224
+script225
+script226
+script23
+script_passport.sh
+script_passport_v2.sh
+=== Ядро и разрядность ===
+Linux debian-vm 6.1.0-53-amd64 #1 SMP PREEMPT_DYNAMIC Debian 6.1.187-1 (2026-09-07) x86_64 GNU/Linux
+=== Версия ОС ===
+PRETTY_NAME="Debian GNU/Linux 12 (bookworm)"
+NAME="Debian GNU/Linux"
+VERSION_ID="12"
+VERSION="12 (bookworm)"
+VERSION_CODENAME=bookworm
+ID=debian
+HOME_URL="https://www.debian.org/"
+SUPPORT_URL="https://www.debian.org/support"
+BUG_REPORT_URL="https://bugs.debian.org/"
+=== Процессор ===
+Модель: AMD Ryzen 9 8940HX with Radeon Graphics
+Частота: 2.0GHz
+Логические ядра: 1
+Кэш:
+  L1d cache:                               64 KiB (1 instance)
+  L1i cache:                               64 KiB (1 instance)
+  L2 cache:                                512 KiB (1 instance)
+  L3 cache:                                16 MiB (1 instance)
+=== Физическая память ===
+MemTotal:         839948 kB
+=== Материнская плата и BIOS ===
+Плата: Incus
+BIOS версия: unknown
+BIOS дата: 02/02/2022
+=== Устройства PCI ===
+00:00.0 Host bridge: Intel Corporation 82G33/G31/P35/P31 Express DRAM Controller
+00:01.0 PCI bridge: Red Hat, Inc. QEMU PCIe Root port
+00:01.1 PCI bridge: Red Hat, Inc. QEMU PCIe Root port
+00:01.2 PCI bridge: Red Hat, Inc. QEMU PCIe Root port
+00:01.3 PCI bridge: Red Hat, Inc. QEMU PCIe Root port
+00:01.4 PCI bridge: Red Hat, Inc. QEMU PCIe Root port
+00:01.5 PCI bridge: Red Hat, Inc. QEMU PCIe Root port
+00:01.6 PCI bridge: Red Hat, Inc. QEMU PCIe Root port
+00:01.7 PCI bridge: Red Hat, Inc. QEMU PCIe Root port
+00:02.0 PCI bridge: Red Hat, Inc. QEMU PCIe Root port
+00:02.1 PCI bridge: Red Hat, Inc. QEMU PCIe Root port
+00:02.2 PCI bridge: Red Hat, Inc. QEMU PCIe Root port
+00:02.3 PCI bridge: Red Hat, Inc. QEMU PCIe Root port
+00:02.4 PCI bridge: Red Hat, Inc. QEMU PCIe Root port
+00:1f.0 ISA bridge: Intel Corporation 82801IB (ICH9) LPC Interface Controller (rev 02)
+00:1f.2 SATA controller: Intel Corporation 82801IR/IO/IH (ICH9R/DO/DH) 6 port SATA Controller [AHCI mode] (rev 02)
+00:1f.3 SMBus: Intel Corporation 82801I (ICH9 Family) SMBus Controller (rev 02)
+01:00.0 Unclassified device [00ff]: Red Hat, Inc. Virtio 1.0 memory balloon (rev 01)
+01:00.1 Unclassified device [00ff]: Red Hat, Inc. Virtio 1.0 RNG (rev 01)
+01:00.2 Keyboard controller: Red Hat, Inc. Virtio 1.0 input (rev 01)
+01:00.3 Input device controller: Red Hat, Inc. Virtio 1.0 input (rev 01)
+01:00.4 Communication controller: Red Hat, Inc. Virtio 1.0 socket (rev 01)
+01:00.5 Communication controller: Red Hat, Inc. Virtio 1.0 console (rev 01)
+01:00.6 USB controller: Red Hat, Inc. QEMU XHCI Host Controller (rev 01)
+01:00.7 Multimedia audio controller: Red Hat, Inc. Device 1059 (rev 01)
+02:00.0 SCSI storage controller: Red Hat, Inc. Virtio 1.0 SCSI (rev 01)
+03:00.0 Unclassified device [0002]: Red Hat, Inc. Virtio 1.0 filesystem (rev 01)
+03:00.1 Unclassified device [0002]: Red Hat, Inc. Virtio 1.0 filesystem (rev 01)
+04:00.0 VGA compatible controller: Red Hat, Inc. Virtio 1.0 GPU (rev 01)
+05:00.0 Ethernet controller: Red Hat, Inc. Virtio 1.0 network device (rev 01)

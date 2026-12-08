@@ -1,0 +1,21 @@
+#!/bin/bash
+
+for prog in nano vi links; do
+    if ! which "$prog" > /dev/null 2>&1; then
+        echo "Ошибка: программа '$prog' не установлена. Установите её перед запуском."
+        exit 1
+    fi
+done
+
+PS3="Выберите пункт: "
+options=("nano" "vi" "links" "Выход")
+
+select opt in "${options[@]}"; do
+    case "$opt" in
+        "nano")   nano ;;
+        "vi")     vi ;;
+        "links")  links ;;
+        "Выход")  echo "Выход из меню."; break ;;
+        *)        echo "Неверный ввод, попробуйте снова." ;;
+    esac
+done

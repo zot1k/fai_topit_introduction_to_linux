@@ -1,0 +1,25 @@
+#!/bin/bash
+
+if [[ $# -ne 3 ]]; then
+    echo "Использование: $0 <файл> <h|t> <количество строк>"
+    exit 1
+fi
+
+file="$1"
+key="$2"
+num="$3"
+
+if [[ ! -f "$file" ]]; then
+    echo "Ошибка: файл '$file' не существует или недоступен"
+    exit 1
+fi
+
+case "$key" in
+    [Hh])
+        head -n "$num" "$file" 2>/dev/null ;;
+    [Tt])
+        tail -n "$num" "$file" 2>/dev/null ;;
+    *)
+        echo "Ошибка: ключ должен быть 'h' (начало) или 't' (конец)"
+        exit 1 ;;
+esac

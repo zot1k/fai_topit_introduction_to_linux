@@ -1,0 +1,8 @@
+#!/bin/bash
+
+LOGFILE="$HOME/script32.log"
+
+while true; do
+    echo "$(date '+%Y-%m-%d %H:%M:%S') PID: $$ PPID: $PPID" >> "$LOGFILE"
+    sleep 2
+done

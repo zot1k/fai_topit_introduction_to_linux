@@ -1,0 +1,13 @@
+#!/bin/bash
+
+count_enter_num=0
+echo "Вводите целые числа (скрипт остановится на чётном):"
+while true; do
+    read -r num_in
+    ((count_enter_num++))
+    if (( num_in % 2 == 0 )); then
+        break
+    fi
+done
+
+echo "Количество введённых чисел: $count_enter_num"

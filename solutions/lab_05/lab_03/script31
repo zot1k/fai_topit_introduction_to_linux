@@ -1,0 +1,30 @@
+#!/bin/bash
+
+# Проверка количества аргументов
+if [[ $# -ne 2 ]]; then
+    echo "Использование: $0 <количество_пользователей> <начальный_номер>"
+    exit 1
+fi
+
+# Проверка прав суперпользователя
+if [[ $EUID -ne 0 ]]; then
+    echo "Ошибка: скрипт должен быть запущен с правами root." >&2
+    exit 1
+fi
+
+count="$1"
+start="$2"
+end=$(( start + count - 1 ))
+
+for (( i = start; i <= end; i++ )); do
+    user="u$i"
+    if id "$user" >/dev/null 2>&1; then
+        echo "Пользователь $user уже существует."
+        continue
+    fi
+
+    pass="DerParol$i"
+    useradd -m -s /bin/bash "$user"
+    echo "$user:$pass" | chpasswd
+    echo "Пользователь $user успешно создан."
+done
